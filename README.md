@@ -10,6 +10,10 @@ with any driver that exposes those interfaces.
 ![.NET](https://img.shields.io/badge/.NET%20Framework-4.x-512BD4)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+## Screenshot
+
+![Kamera Ayarlari](screenshot.png)
+
 ## Features
 
 - **Picture controls** — brightness, contrast, saturation, hue, gamma, sharpness, white balance (automatic or
