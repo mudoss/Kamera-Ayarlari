@@ -1,51 +1,31 @@
-# Kamera Ayarları (Camera Settings)
+# Kamera Ayarlari
 
-**Kamera Ayarları** is a small Windows tool that exposes the picture controls of a USB webcam — the ones Windows'
-built-in Camera app hides — with a live preview so you can see the result while you adjust it.
-
-It talks to the camera through DirectShow (`IAMVideoProcAmp`, `IAMCameraControl`, `IAMStreamConfig`), so it works
-with any driver that exposes those interfaces.
-
-![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D4)
-![.NET](https://img.shields.io/badge/.NET%20Framework-4.x-512BD4)
-![License](https://img.shields.io/badge/license-MIT-green)
-
-## Screenshot
+A small Windows tool that exposes the picture controls of a USB webcam — the ones the built-in Camera app hides — with
+a live preview while you adjust them. It talks to the camera through DirectShow, so it works with any driver that
+exposes those interfaces.
 
 ![Kamera Ayarlari](screenshot.png)
 
 ## Features
 
-- **Picture controls** — brightness, contrast, saturation, hue, gamma, sharpness, white balance (automatic or
-  manual), backlight compensation, gain.
-- **Camera controls** — zoom, focus (automatic or manual), exposure (automatic or manual).
-- **Live preview** from the selected camera, with a resolution / frame-rate picker (e.g. 1280×720 MJPG at 30 fps).
-- **Per-device settings** — values are saved in `KameraAyarlari.ini` next to the program, keyed by the camera's
-  device path, so each camera keeps its own profile.
-- **One-shot apply from the command line** — `KameraAyarlari.exe /uygula` applies the saved settings without
-  opening the window (handy for a scheduled task or a shortcut).
-- **Dark UI** with sliders and switches that follow the Windows 10 / Windows 11 look.
-
-## Requirements
-
-- Windows 10 or Windows 11
-- A USB / integrated camera whose driver exposes the DirectShow camera interfaces
-- .NET Framework 4.x (preinstalled)
+- Picture controls: brightness, contrast, saturation, hue, gamma, sharpness, white balance, backlight compensation, gain
+- Camera controls: zoom, focus (auto / manual), exposure (auto / manual)
+- Live preview with a resolution and frame-rate picker (e.g. 1280×720 MJPG at 30 fps)
+- Per-device settings saved in `KameraAyarlari.ini`, keyed by the camera's device path
+- `KameraAyarlari.exe /uygula` applies the saved settings without opening the window
+- Dark UI following the Windows 10 / Windows 11 look
 
 ## Download
 
-Grab **`Kamera Ayarları.zip`** (contains `Kamera Ayarları.exe`) from the
-[Releases](https://github.com/mudoss/Kamera-Ayarlari/releases) page, extract it and run the EXE.
+Grab **`KameraAyarlari.exe`** from the [Releases](https://github.com/mudoss/Kamera-Ayarlari/releases) page and run it.
 
 ## Notes
 
 - The interface text of this app is Turkish.
-- Windows 10/11 privacy settings can block the camera for desktop apps: *Settings > Privacy > Camera*.
-- If the camera is already in use by another program (Teams, Camera app, a browser), Windows may not allow the
-  settings to be changed; close the other app and try again.
-- Only the compiled program is available for this app — no source code is included in this repository.
-- Independent project; not affiliated with Microsoft.
+- Windows privacy settings can block the camera for desktop apps: *Settings > Privacy > Camera*.
+- If another program is using the camera, close it and try again.
+- Only the compiled program is available — no source code is included.
 
 ## License
 
-[MIT](LICENSE) — free to use, modify and redistribute.
+[MIT](LICENSE)
