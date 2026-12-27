@@ -1,6 +1,6 @@
 # Kamera Ayarlari
 
-![Screenshot](screenshot.png)
+![Preview](screenshot.png)
 
 Kamera Ayarlari is a webcam control utility with live DirectShow preview.
 
@@ -14,6 +14,12 @@ Kamera Ayarlari allows users to inspect and adjust webcam hardware properties (b
 - **🎥 DirectShow Live Preview**: Real-time video feed from connected webcams.
 - **🎛️ Hardware Controls**: Adjust brightness, contrast, zoom, focus, and exposure.
 - **💾 Settings Management**: Save and apply preferred camera configurations.
+
+---
+
+## Screenshots / Previews
+
+![Preview](screenshot.png)
 
 ---
 
