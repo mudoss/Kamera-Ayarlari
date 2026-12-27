@@ -1,5 +1,7 @@
 # Kamera Ayarlari
 
+![Screenshot](screenshot.png)
+
 Kamera Ayarlari is a webcam control utility with live DirectShow preview.
 
 ## What It Is Used For
