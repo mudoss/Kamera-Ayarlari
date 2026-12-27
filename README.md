@@ -1,31 +1,27 @@
 # Kamera Ayarlari
 
-A small Windows tool that exposes the picture controls of a USB webcam — the ones the built-in Camera app hides — with
-a live preview while you adjust them. It talks to the camera through DirectShow, so it works with any driver that
-exposes those interfaces.
+Kamera Ayarlari is a webcam control utility with live DirectShow preview.
 
-![Kamera Ayarlari](screenshot.png)
+## What It Is Used For
+Kamera Ayarlari allows users to inspect and adjust webcam hardware properties (brightness, contrast, zoom, focus, exposure) in real time with a live video feed.
 
-## Features
+---
 
-- Picture controls: brightness, contrast, saturation, hue, gamma, sharpness, white balance, backlight compensation, gain
-- Camera controls: zoom, focus (auto / manual), exposure (auto / manual)
-- Live preview with a resolution and frame-rate picker (e.g. 1280×720 MJPG at 30 fps)
-- Per-device settings saved in `KameraAyarlari.ini`, keyed by the camera's device path
-- `KameraAyarlari.exe /uygula` applies the saved settings without opening the window
-- Dark UI following the Windows 10 / Windows 11 look
+## Program Features
 
-## Download
+- **🎥 DirectShow Live Preview**: Real-time video feed from connected webcams.
+- **🎛️ Hardware Controls**: Adjust brightness, contrast, zoom, focus, and exposure.
+- **💾 Settings Management**: Save and apply preferred camera configurations.
 
-Grab **`KameraAyarlari.exe`** from the [Releases](https://github.com/mudoss/Kamera-Ayarlari/releases) page and run it.
+---
 
-## Notes
+## How to Use
 
-- The interface text of this app is Turkish.
-- Windows privacy settings can block the camera for desktop apps: *Settings > Privacy > Camera*.
-- If another program is using the camera, close it and try again.
-- Only the compiled program is available — no source code is included.
+1. Launch Kamera Ayarlari and select your webcam device.
+2. Adjust sliders for brightness, focus, exposure, or zoom.
+3. View real-time changes on the live preview screen.
+
+---
 
 ## License
-
-[MIT](LICENSE)
+MIT License
