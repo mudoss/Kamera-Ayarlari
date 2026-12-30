@@ -1,51 +1,52 @@
-# Kamera Ayarları
+# Camera Settings
 
-Kamera Ayarları, canlı DirectShow önizlemeli bir webcam ayar programıdır.
+Camera Settings is a webcam control utility with live DirectShow preview.
 
-## Ne İşe Yarar
-Kamera Ayarları; webcam'in donanım özelliklerini (parlaklık, karşıtlık, yakınlaştırma, odak, pozlama vb.) canlı görüntüyle birlikte gerçek zamanlı olarak görmenizi ve ayarlamanızı sağlar.
-
----
-
-## Program Özellikleri
-
-- **🎥 DirectShow canlı önizleme**: seçilen kameradan gerçek zamanlı görüntü.
-- **🎛️ Donanım denetimleri**: parlaklık, karşıtlık, yakınlaştırma, odak ve pozlama gibi ayarlar.
-- **💾 Ayar yönetimi**: tercih ettiğiniz kamera ayarlarını kaydedin ve uygulayın.
-- **🎚️ Otomatik modlar**: kamera destekliyorsa otomatik pozlama, beyaz dengesi ve kazanç.
-- **🎞️ Video formatı**: kameranın gönderdiği çözünürlük ve kare hızını seçin.
-- **▶️ Windows ile başlat**: isterseniz kayıtlı ayarlarınız her oturum açılışta yeniden uygulanır.
+## What It Is Used For
+Camera Settings allows users to inspect and adjust webcam hardware properties (brightness, contrast, zoom, focus, exposure) in real time with a live video feed.
 
 ---
 
-## Ekran Görüntüleri
+## Program Features
 
-![Önizleme](screenshot.png)
-
----
-
-## Nasıl Kullanılır
-
-1. Kamera Ayarları'nı başlatın ve kameranızı seçin.
-2. Parlaklık, odak, pozlama ya da yakınlaştırma kaydırıcılarını ayarlayın.
-3. Değişikliği canlı önizlemede hemen görün.
+- **🎥 DirectShow Live Preview**: Real-time video feed from connected webcams.
+- **🎛️ Hardware Controls**: Adjust brightness, contrast, zoom, focus, and exposure.
+- **💾 Settings Management**: Save and apply preferred camera configurations.
+- **🎥 DirectShow live preview**: real-time video feed from the selected webcam.
+- **🎚️ Auto modes**: automatic exposure, white balance and gain where the camera supports them.
+- **🎞️ Video format**: choose the resolution and frame rate the camera delivers.
+- **▶️ Start with Windows**: optionally re-apply your saved settings at every logon.
 
 ---
 
-## İndirme ve Kurulum
+## Screenshots / Previews
 
-1. [Releases](https://github.com/mudoss/Kamera-Ayarlari/releases) sayfasından `KameraAyarlari.exe` indirin ve çalıştırın — tek dosya, kurulum yok.
-2. .NET Framework 4.x Windows ile birlikte geldiği için Windows 10 veya 11 yeterlidir.
-
-Ayarlarınız programın yanındaki `KameraAyarlari.ini` dosyasına yazılır. Bir kısayol ya da betikle ayarları istediğiniz an `KameraAyarlari.exe /uygula` komutuyla yeniden uygulayabilirsiniz.
+![Preview](screenshot.png)
 
 ---
 
-## Lisans
+## How to Use
 
-Kamera Ayarları **PolyForm Noncommercial License 1.0.0** ile lisanslıdır — bkz. [LICENSE](LICENSE) veya <https://polyformproject.org/licenses/noncommercial/1.0.0>.
+1. Launch Camera Settings and select your webcam device.
+2. Adjust sliders for brightness, focus, exposure, or zoom.
+3. View real-time changes on the live preview screen.
 
-- **İzin verilen:** kişisel ve diğer ticari olmayan kullanım (inceleme, hobi projeleri, özel eğlence, araştırma, ticari olmayan kuruluşlar).
-- **Yasak:** ticari kullanım, ticari dağıtım ve programın satılması.
+---
 
-Copyright (c) 2026 mudoss. Ticari lisans için yazarla iletişime geçin.
+## Download & Install
+
+1. Download `KameraAyarlari.exe` from the [Releases](https://github.com/mudoss/Kamera-Ayarlari/releases) page and run it — a single file, nothing to install.
+2. Requires Windows 10 or 11 with the .NET Framework 4.x that is already part of Windows.
+
+Your settings are saved to `KameraAyarlari.ini` next to the program. A shortcut or script can re-apply them at any time with `KameraAyarlari.exe /uygula`.
+
+---
+
+## License
+
+Camera Settings is licensed under the **PolyForm Noncommercial License 1.0.0** — see [LICENSE](LICENSE) or <https://polyformproject.org/licenses/noncommercial/1.0.0>.
+
+- **Allowed:** personal and other non-commercial use (study, hobby projects, private entertainment, research, non-commercial organizations).
+- **Not allowed:** commercial use, commercial distribution, or selling the software.
+
+Copyright (c) 2026 mudoss. For commercial licensing, contact the author.
